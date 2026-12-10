@@ -1,0 +1,82 @@
+{
+  "title": "เกณฑ์การพิจารณาแบบฟอร์มที่ 5 (เชื่อมโยงแบบฟอร์มที่ 1–4) เพื่อคัดเลือก Best Practice และวิจัยในชั้นเรียน",
+  "institution": "โรงเรียนแสนสุข",
+  "academic_year": "2569",
+  "reviewer_mode": "INDIVIDUAL_REVIEWER",
+  "total_reviewers_per_submission": 3,
+
+  "terminology_rules": {
+    "individual_sheet_label": "ความเห็นของกรรมการผู้พิจารณา",
+    "forbidden_term_in_individual_sheet": "มติคณะกรรมการคัดเลือก",
+    "note": "คำว่า มติคณะกรรมการคัดเลือก ใช้เฉพาะในใบสรุปผลรวมของกรรมการ 3 ท่านเท่านั้น"
+  },
+
+  "gatekeeper": {
+    "GK1": {
+      "requirement": "ต้องมีแบบฟอร์มที่ 5 และหลักฐานความต่อเนื่องจากแบบฟอร์มที่ 1–4 (กรณีมีการนิเทศการสอนก่อนวันที่ 11 ธ.ค. 2569)",
+      "if_missing": "ให้คะแนนตามหลักฐานที่มีจริง (ระดับ 1–2) และหมายเหตุว่า 'ขาดหลักฐานแบบฟอร์มที่ 1–4 ครบถ้วน ยังไม่เข้าเกณฑ์คัดเลือก Best Practice'"
+    }
+  },
+
+  "scoring": {
+    "scale": {
+      "1": "ต้องแก้ไขเร่งด่วน",
+      "2": "พอใช้ / ควรปรับปรุง",
+      "3": "ดี / ผ่านเกณฑ์พื้นฐาน",
+      "4": "ดีมาก",
+      "5": "ดีเยี่ยม"
+    },
+    "total_indicators": 10,
+    "raw_score_max": 50,
+    "net_score_formula": "raw_score * 2",
+    "net_score_max": 100,
+    "status_rule": "คะแนน >= 3 = ผ่าน, คะแนน 1–2 = ปรับปรุง"
+  },
+
+  "evaluation_domains": [
+    { "domain": 1, "name": "ความสอดคล้องของกระบวนการ PLC (แบบฟอร์ม 1–5)", "weight": "20%" },
+    { "domain": 2, "name": "คุณภาพทางระเบียบวิธีวิจัย (ชื่อเรื่อง ตัวแปร เครื่องมือวัด)", "weight": "30%" },
+    { "domain": 3, "name": "จุดเน้นสถานศึกษา (ทักษะและพหุปัญญา)", "weight": "30%" },
+    { "domain": 4, "name": "ศักยภาพการต่อยอดและขยายผลสู่ Best Practice", "weight": "20%" }
+  ],
+
+  "reference_frameworks": {
+    "multiple_intelligences_9": [
+      "ด้านภาษา (Linguistic)",
+      "ด้านตรรกะและคณิตศาสตร์ (Logical-Mathematical)",
+      "ด้านมิติสัมพันธ์ (Spatial)",
+      "ด้านร่างกายและการเคลื่อนไหว (Bodily-Kinesthetic)",
+      "ด้านดนตรี (Musical)",
+      "ด้านมนุษยสัมพันธ์ (Interpersonal)",
+      "ด้านการเข้าใจตนเอง (Intrapersonal)",
+      "ด้านธรรมชาติ (Naturalist)",
+      "ด้านการคิดใคร่ครวญเชิงอัตถิภาวนิยม (Existential)"
+    ],
+    "A2D_model": {
+      "A1": "Area – พื้นที่/แหล่งเรียนรู้",
+      "A2": "Learning Activity – กิจกรรมการเรียนรู้",
+      "D": "Digital Platform – แพลตฟอร์มดิจิทัล"
+    }
+  },
+
+  "strict_grading_guards": [
+    "ห้ามให้ 4–5 คะแนน หากไม่มีหลักฐานเชิงประจักษ์ อ้างทฤษฎีเพียงผิวเผิน หรือไม่มีตัวเลขเปรียบเทียบผลก่อน–หลังที่ชัดเจน",
+    "ข้อ 6 (ทักษะ): หากชื่อเรื่องเน้น 'ทักษะ' แต่เครื่องมือวัดเพียงความรู้ความจำ ให้ไม่เกิน 2 คะแนน",
+    "ข้อ 7 (พหุปัญญา/A2D): หากกล่าวถึง 'พหุปัญญา' อย่างกว้าง ๆ ไม่ระบุด้านและไม่เชื่อมโยงทักษะการรู้คิด ให้ไม่เกิน 2 คะแนน หากไม่กล่าวถึงเลยให้ 1 คะแนน",
+    "ข้อ 9 (หลักฐานเชิงประจักษ์): หากไม่มีการเปรียบเทียบก่อน–หลัง หรือไม่มีหลักฐานจากแบบฟอร์มที่ 4 ให้ไม่เกิน 2 คะแนน",
+    "ประเมินเฉพาะหลักฐานที่ปรากฏในเอกสาร ห้ามคิดแทนหรือเติมข้อมูลที่ผู้ส่งไม่ได้เขียนไว้"
+  ],
+
+  "decision_logic_individual": {
+    "PASS_BEST_PRACTICE": "gatekeeper_passed == true AND net_score >= 80 AND min(all_indicator_scores) >= 3",
+    "PASS_RESEARCH_DOWNGRADED": "net_score >= 80 BUT (min(all_indicator_scores) < 3 OR gatekeeper_passed == false)",
+    "PASS_RESEARCH": "60 <= net_score <= 79",
+    "REVISE_FORM_5": "net_score < 60"
+  },
+
+  "aggregation_logic_3_reviewers": {
+    "final_score_formula": "(reviewer1_net + reviewer2_net + reviewer3_net) / 3",
+    "best_practice_qualification": "final_score >= 80 AND count(reviewers_voting_PASS_BEST_PRACTICE) >= 2",
+    "label": "มติคณะกรรมการคัดเลือก"
+  }
+}
