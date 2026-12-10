@@ -7,7 +7,7 @@ from pydantic import BaseModel
 st.set_page_config(page_title="ระบบตรวจแบบฟอร์มที่ 5 | โรงเรียนแสนสุข",
                    page_icon="📝", layout="wide")
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 MAX_TOTAL_MB = 18
 FILE_TYPES = ["pdf", "png", "jpg", "jpeg"]
 FORMS = [f"แบบฟอร์มที่ {i}" for i in range(1, 6)]
