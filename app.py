@@ -13,7 +13,7 @@ FILE_TYPES = ["pdf", "png", "jpg", "jpeg"]
 FORMS = [f"แบบฟอร์มที่ {i}" for i in range(1, 6)]
 INDICATORS = [
     "ปัญหาผู้เรียนและหลักฐานรองรับ (ฟอร์ม 1)",
-    "ความต่อเนื่องของวงจร PLC (ฟอร์ม 2–4 สู่ 5)",
+    "ความต่อเนื่องของวงจร PLC (แบบฟอร์ม 2–4 สู่ 5)",
     "ชื่อหัวข้อวิจัย/IS",
     "ตัวแปรต้นและตัวแปรตาม",
     "เครื่องมือวัดผลและวิธีเก็บข้อมูล",
@@ -262,3 +262,7 @@ if st.button("🔍 ตรวจประเมิน", type="primary", disabled=
     safe_name = re.sub(r'[\\/:*?"<>|]', "_", ev.teacher_name or "ครู")
     st.download_button("⬇️ ดาวน์โหลดใบประเมิน (.md)", report.encode("utf-8"),
                        file_name=f"ใบประเมิน_{safe_name}.md", mime="text/markdown")
+
+# ---------- เครดิตผู้พัฒนา ----------
+st.markdown("---")
+st.markdown("<p style='text-align: center; color: gray; font-size: 14px;'>พัฒนาโดย <b>ทีมงานวิจัย โรงเรียนแสนสุข</b> ปีการศึกษา 2569</p>", unsafe_allow_html=True)
